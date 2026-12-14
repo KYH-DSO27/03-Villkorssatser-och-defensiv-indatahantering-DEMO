@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="01_BeslutsfattandeOchBooleskLogik/01_BeslutsfattandeOchBooleskLogik.csproj" />
+  <Project Path="02_SwitchOchPatternMatching/02_SwitchOchPatternMatching.csproj" />
+  <Project Path="03_TernarOperatorOchValidering/03_TernarOperatorOchValidering.csproj" />
+  <Project Path="04_DevSecOpsOchFallgropar/04_DevSecOpsOchFallgropar.csproj" />
+</Solution>
